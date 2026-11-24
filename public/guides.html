@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educational & Technical Guides | Writify AI</title>
+  <meta name="description" content="In-depth technical and formatting guides for realistic digital handwriting simulation, assignment styling, margin calibration, and 300 DPI print exporting.">
+  <link rel="canonical" href="https://writify-ai.vercel.app/guides">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&display=swap">
+  <style>
+    :root { --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif; --font-head: 'Outfit', system-ui, sans-serif; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-sans); background: #fafaf9; color: #1e293b; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    header { background: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 18px 24px; position: sticky; top: 0; z-index: 50; }
+    .nav-container { max-width: 1000px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: var(--font-head); font-size: 22px; font-weight: 900; color: #09090b; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .logo-badge { font-size: 11px; background: #f0fdf4; color: #16a34a; padding: 2px 8px; border-radius: 9999px; border: 1px solid #bbf7d0; font-family: var(--font-sans); }
+    nav a { font-size: 14px; font-weight: 600; color: #64748b; text-decoration: none; margin-left: 20px; transition: color 0.15s; }
+    nav a:hover, nav a.active { color: #09090b; }
+    .cta-btn { background: #09090b; color: #ffffff !important; padding: 8px 16px; border-radius: 10px; font-weight: 700; }
+    .container { max-width: 860px; margin: 40px auto; padding: 0 24px; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 24px; padding: 48px; box-shadow: 0 4px 20px -4px rgba(0,0,0,0.03); }
+    h1 { font-family: var(--font-head); font-size: 36px; font-weight: 900; color: #09090b; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .tagline { font-size: 18px; color: #64748b; margin-bottom: 32px; font-weight: 500; }
+    h2 { font-family: var(--font-head); font-size: 24px; font-weight: 800; color: #09090b; margin: 40px 0 16px 0; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px; }
+    h3 { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: #0f172a; margin: 24px 0 10px 0; }
+    p, ul, ol { margin-bottom: 16px; font-size: 15px; color: #334155; }
+    ul, ol { padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    .guide-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; margin: 20px 0; }
+    .callout { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 24px 0; font-size: 14px; color: #1e40af; }
+    footer { border-top: 1px solid #e2e8f0; background: #ffffff; padding: 36px 24px; margin-top: 80px; text-align: center; font-size: 13px; color: #64748b; }
+    footer a { color: #09090b; font-weight: 600; text-decoration: none; margin: 0 10px; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 640px) { .card { padding: 28px 20px; } h1 { font-size: 28px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        Writify AI <span class="logo-badge">Guides</span>
+      </a>
+      <nav>
+        <a href="/editor">Studio</a>
+        <a href="/guides" class="active">Guides</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/editor" class="cta-btn">Start Writing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1>Technical & Educational Guides</h1>
+      <p class="tagline">Comprehensive documentation on realistic handwriting synthesis, document formatting, and print optimization.</p>
+
+      <h2>Guide 1: The Science of Realistic Digital Handwriting</h2>
+      <p>Standard computerized text rendering relies on uniform typographic grids: every letter sits on a static horizontal line, letter-spacing is uniform, and stroke thickness remains fixed across all words. When printed, this uniformity immediately reveals computer generation to the human eye.</p>
+      <p>Human handwriting is governed by physiological mechanics: hand tremor, forearm rotation, varying grip pressure, and paper friction. To reproduce genuine human handwriting digitally, Writify AI models three core phenomena:</p>
+      
+      <div class="guide-box">
+        <h3>1. Baseline Drift and Wobble</h3>
+        <p>A human hand cannot maintain a mathematically level trajectory across a page. As fatigue increases towards the right side of a lined paper, words drift up or down by 0.5 to 2.5 millimeters. Writify AI introduces controlled pseudo-random Gaussian noise across word clusters to simulate natural hand progression without detaching words from paper rulings.</p>
+
+        <h3>2. Ink Capillarity and Pressure Dynamics</h3>
+        <p>Fountain pens and rollerballs release ink into porous paper fibers via capillary action. Where a pen pauses or changes direction (such as loop descenders in letters like 'g', 'y', and 'f'), ink pools slightly darker. Writify AI replicates this through multi-pass SVG filter convolutions and stroke alpha variation.</p>
+
+        <h3>3. Glyph Rotation Variance</h3>
+        <p>No human writes identical characters identically twice in the same sentence. Writify AI applies micro-rotations (between -1.5 degrees and +1.5 degrees) and slight vertical scaling offsets to adjacent glyphs to break visual repetition.</p>
+      </div>
+
+      <h2>Guide 2: Converting Typed Homework into Lined Notebook Submissions</h2>
+      <p>When preparing assignments, laboratory reports, or study summaries for academic submission, following a structured preparation workflow ensures the highest visual quality and authenticity:</p>
+      <ol>
+        <li><strong>Draft and Proofread in Plain Text:</strong> Finalize all wording, equations, and citations before pasting into the generator. While the auto-mistake engine adds realistic corrections, intentional content should be free of unintended spelling errors.</li>
+        <li><strong>Select Paper Ruling to Match Regional Standards:</strong> In North America, Wide Ruled (8.7 mm) and College Ruled (7.1 mm) are standard. In the UK, Commonwealth, and South Asia, 8 mm single ruled paper with a left vertical red margin is standard. Choose the template that matches your institution's customary stationary.</li>
+        <li><strong>Calibrate Font Selection to Document Tone:</strong> For formal laboratory records, select neat semi-cursive or architectural print fonts. For standard lecture notes, select casual script or freehand print styles.</li>
+        <li><strong>Incorporate Structured Headings:</strong> Use colored ink (such as dark red or deep emerald green) for major section headers, while keeping body paragraphs in royal blue or midnight black ballpoint ink.</li>
+      </ol>
+
+      <div class="callout">
+        <strong>Pro Tip:</strong> For assignments spanning multiple pages, enable the "Natural Fatigue" toggle. This gradually increases baseline variance and subtly widens word spacing across pages 2, 3, and 4, perfectly mirroring genuine long-form handwritten assignments.
+      </div>
+
+      <h2>Guide 3: Margin Offsets, Line Rulings, and 300 DPI Print Calibration</h2>
+      <p>A common error when exporting digital documents for physical printing is resolution mismatch. Standard screen graphics render at 72 or 96 DPI (dots per inch), resulting in fuzzy, pixelated text when printed by modern 600 or 1200 DPI laser and inkjet printers.</p>
+
+      <h3>Target Dimensions for 300 DPI Export</h3>
+      <p>Writify AI's rendering engine generates vectors scaled to true 300 DPI archival print dimensions:</p>
+      <ul>
+        <li><strong>Standard A4 Page:</strong> 2480 pixels wide by 3508 pixels tall (210 x 297 millimeters).</li>
+        <li><strong>Standard US Letter Page:</strong> 2550 pixels wide by 3300 pixels tall (8.5 x 11.0 inches).</li>
+        <li><strong>Safe Margin Offsets:</strong> A minimum top margin of 80px (approx. 20mm) and left margin of 120px (approx. 28mm) ensures content never gets clipped by physical printer feed rollers or binder punch holes.</li>
+      </ul>
+
+      <h3>Printer Settings Checklist</h3>
+      <p>When printing your generated PDF from Adobe Acrobat, Preview, or Chrome:</p>
+      <ul>
+        <li>Set Page Sizing to <strong>"Actual Size" (100%)</strong> rather than "Fit to Printable Area" to preserve exact rule line spacing.</li>
+        <li>Set Print Quality to <strong>"High" or "Best"</strong> (minimum 600 DPI output).</li>
+        <li>If printing onto pre-lined physical notebook paper, select the <strong>"Transparent Background"</strong> export option in Writify AI so only the ink strokes print onto your paper.</li>
+      </ul>
+
+      <h2>Guide 4: Academic Realism and Simulating Human Imperfection</h2>
+      <p>Perfect handwriting appears artificial because real humans inevitably make small errors. Writify AI includes an intelligent mistake simulation engine:</p>
+      <ul>
+        <li><strong>Single Strike-through:</strong> A clean horizontal line through a word followed by the corrected word, standard in examination environments.</li>
+        <li><strong>Wavy Scribble:</strong> Multiple rapid horizontal zig-zags masking a mistyped term, common in fast lecture notes.</li>
+        <li><strong>Caret Insertion:</strong> An inverted caret symbol inserting an omitted word above the baseline.</li>
+      </ul>
+      <p>We recommend setting the mistake probability slider between 1% and 3% for optimal believability without disrupting legibility.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Writify AI — Free Online Handwritten Assignment Generator</p>
+    <div style="margin-top: 12px;">
+      <a href="/editor">Studio</a>
+      <a href="/guides">Guides</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+    <p style="margin-top: 14px; color: #94a3b8; font-size: 12px;">Copyright 2026 Writify AI. Created by Vitesh Pallapothu. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Writify AI</title>
+  <meta name="description" content="Discover the story, mission, and engineering behind Writify AI — the realistic handwriting penmanship studio built by Vitesh Pallapothu for students and creators.">
+  <link rel="canonical" href="https://writify-ai.vercel.app/about">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&display=swap">
+  <style>
+    :root { --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif; --font-head: 'Outfit', system-ui, sans-serif; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-sans); background: #fafaf9; color: #1e293b; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    header { background: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 18px 24px; position: sticky; top: 0; z-index: 50; }
+    .nav-container { max-width: 1000px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: var(--font-head); font-size: 22px; font-weight: 900; color: #09090b; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .logo-badge { font-size: 11px; background: #f0fdf4; color: #16a34a; padding: 2px 8px; border-radius: 9999px; border: 1px solid #bbf7d0; font-family: var(--font-sans); }
+    nav a { font-size: 14px; font-weight: 600; color: #64748b; text-decoration: none; margin-left: 20px; transition: color 0.15s; }
+    nav a:hover, nav a.active { color: #09090b; }
+    .cta-btn { background: #09090b; color: #ffffff !important; padding: 8px 16px; border-radius: 10px; font-weight: 700; }
+    .container { max-width: 860px; margin: 40px auto; padding: 0 24px; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 24px; padding: 48px; box-shadow: 0 4px 20px -4px rgba(0,0,0,0.03); }
+    h1 { font-family: var(--font-head); font-size: 36px; font-weight: 900; color: #09090b; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .tagline { font-size: 18px; color: #64748b; margin-bottom: 32px; font-weight: 500; }
+    h2 { font-family: var(--font-head); font-size: 24px; font-weight: 800; color: #09090b; margin: 36px 0 14px 0; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px; }
+    p, ul { margin-bottom: 16px; font-size: 15px; color: #334155; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
+    .grid-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; }
+    .grid-card h3 { font-family: var(--font-head); font-size: 16px; font-weight: 800; color: #09090b; margin-bottom: 6px; }
+    .grid-card p { font-size: 13px; color: #64748b; margin: 0; }
+    footer { border-top: 1px solid #e2e8f0; background: #ffffff; padding: 36px 24px; margin-top: 80px; text-align: center; font-size: 13px; color: #64748b; }
+    footer a { color: #09090b; font-weight: 600; text-decoration: none; margin: 0 10px; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 640px) { .card { padding: 28px 20px; } h1 { font-size: 28px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        Writify AI <span class="logo-badge">Mission</span>
+      </a>
+      <nav>
+        <a href="/editor">Studio</a>
+        <a href="/guides">Guides</a>
+        <a href="/about" class="active">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/editor" class="cta-btn">Start Writing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1>About Writify AI</h1>
+      <p class="tagline">Bridging the gap between digital speed and the human warmth of organic penmanship.</p>
+
+      <h2>Our Story & Mission</h2>
+      <p>Writify AI was founded by <strong>Vitesh Pallapothu</strong> with a clear vision: eliminate the physical hand strain and countless hours spent writing repetitive notes, homework assignments, and laboratory reports by hand, while preserving the authentic, personal aesthetic of human penmanship.</p>
+      <p>In modern education and creative work, students and professionals generate high-quality research, essays, and notes on computers. However, many courses, professors, and personal applications still require handwritten submissions. Existing font tools produce rigid, repetitive typography that looks unmistakably printed by a computer. Writify AI was engineered to change that.</p>
+
+      <h2>The Penmanship Engine Technology</h2>
+      <p>Unlike standard text processors that stamp identical digital glyphs along a straight line, Writify AI uses an advanced in-browser rendering engine designed around human biomechanics:</p>
+      
+      <div class="grid">
+        <div class="grid-card">
+          <h3>Organic Baseline Jitter</h3>
+          <p>Micro-adjustments fluctuate word alignment across every line, naturally mimicking human fatigue and movement.</p>
+        </div>
+        <div class="grid-card">
+          <h3>Ink Bleed & Pooling</h3>
+          <p>Simulates the capillary action of paper fibers absorbing royal blue and midnight black fountain/gel inks.</p>
+        </div>
+        <div class="grid-card">
+          <h3>Academic Auto-Mistakes</h3>
+          <p>Subtly introduces natural pen scratch-outs and wavy strike-throughs at realistic student error rates.</p>
+        </div>
+        <div class="grid-card">
+          <h3>Ruled Line Calibration</h3>
+          <p>Interactive 4-corner margin alignment snaps text rows directly onto standard student notebook rulings.</p>
+        </div>
+      </div>
+
+      <h2>Our Commitment to Students: 100% Free Forever</h2>
+      <p>We believe essential educational productivity tools should be universally accessible. Writify AI is completely free to use:</p>
+      <ul>
+        <li><strong>No Paywalls or Subscriptions:</strong> Every user has unlimited access to multi-page 300 DPI PDF exports.</li>
+        <li><strong>Zero Forced Watermarks:</strong> We never ruin your academic submissions with forced branding stamps.</li>
+        <li><strong>Privacy by Architecture:</strong> Your document parsing and rendering happen locally in your web browser.</li>
+      </ul>
+
+      <h2>Founder & Development</h2>
+      <p>Writify AI is actively maintained and continuously updated with new handwriting fonts, world script support (including Devanagari, Arabic, and Cyrillic), and high-resolution notebook templates.</p>
+      <p>
+        <strong>Founder & Lead Developer:</strong> Vitesh Pallapothu<br>
+        <strong>Official Contact:</strong> <a href="mailto:viteshpallapothu07@gmail.com">viteshpallapothu07@gmail.com</a><br>
+        <strong>Instagram:</strong> <a href="https://www.instagram.com/vitesh_07_02/" target="_blank" rel="noopener noreferrer">@vitesh_07_02</a>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Writify AI. All rights reserved.</p>
+    <p style="margin-top: 8px;">
+      <a href="/">Home</a>
+      <a href="/editor">Studio</a>
+      <a href="/guides">Educational Guides</a>
+      <a href="/about">About Us</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </p>
+  </footer>
+</body>
+</html>

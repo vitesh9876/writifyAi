@@ -42,6 +42,8 @@ const VALID_APP_ROUTES = new Set([
   "privacy",
   "terms",
   "about",
+  "contact",
+  "guides",
   "faq",
   "sitemap",
   "languages",
@@ -61,7 +63,7 @@ export async function GET(request: Request) {
   const cleanPath = pathname.replace(/^\//, "");
   const firstSegment = cleanPath.split("/")[0] || "";
 
-  // 1. Static file in public directory
+  // 1. Static file or dedicated static HTML page in public directory
   if (pathname && pathname !== "/") {
     const publicPath = path.join(process.cwd(), "public", cleanPath);
     if (fs.existsSync(publicPath) && fs.statSync(publicPath).isFile()) {
@@ -72,6 +74,19 @@ export async function GET(request: Request) {
         status: 200,
         headers: {
           "Content-Type": contentType,
+          "Cache-Control": "public, max-age=3600",
+        },
+      });
+    }
+
+    // Check for clean extensionless HTML routes (e.g., /privacy -> public/privacy.html)
+    const publicHtmlPath = path.join(process.cwd(), "public", `${cleanPath}.html`);
+    if (fs.existsSync(publicHtmlPath) && fs.statSync(publicHtmlPath).isFile()) {
+      const html = fs.readFileSync(publicHtmlPath, "utf8");
+      return new NextResponse(html, {
+        status: 200,
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
           "Cache-Control": "public, max-age=3600",
         },
       });
