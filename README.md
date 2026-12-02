@@ -1,7 +1,8 @@
 # Writify AI
 
-> **The Next-Generation Digital Text to Hyper-Realistic Handwriting AI Studio**  
-> Convert essays, assignments, code notes, and letters into authentic, human-like cursive handwriting on realistic ruled notebooks, textured stationery, and custom uploaded paper backgrounds. 100% Free & Open-Access.
+A digital handwriting studio for customizable penmanship, paper layouts and document exports.
+
+[Open the studio](https://writify-ai.vercel.app/) · [Developer profile](https://github.com/vitesh9876)
 
 ---
 
