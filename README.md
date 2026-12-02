@@ -2,6 +2,15 @@
 
 # Writify AI
 
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Purpose** | Digital handwriting studio with customizable penmanship, paper layouts, diagrams and document exports. |
+| **Stack** | Next.js, TypeScript, browser-based handwriting tools |
+| **Quick note** | Open the live studio or run npm install and npm run dev locally. |
+
+
 A digital handwriting studio for customizable penmanship, paper layouts and document exports.
 
 [Open the studio](https://writify-ai.vercel.app/) · [Developer profile](https://github.com/vitesh9876)
