@@ -1,3 +1,5 @@
+[![License](https://img.shields.io/badge/License-All%20rights%20reserved-64748b)](LICENSE)
+
 # Writify AI
 
 A digital handwriting studio for customizable penmanship, paper layouts and document exports.
@@ -101,3 +103,6 @@ Connect:
 - **WhatsApp**: [+91 9494006022](https://wa.me/919494006022)  
 - **Email**: [viteshpallapothu07@gmail.com](mailto:viteshpallapothu07@gmail.com)
 
+## Licensing
+
+Original project materials are [all rights reserved](LICENSE). Third-party components retain their own licenses.
